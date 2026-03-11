@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Specialists | Arora Nursing Home | Phillaur</title>
+    <meta name="description" content="Meet the specialized doctors at Arora Nursing Home, including Dr. Satish Arora and Dr. Mohit Sharma.">
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .page-header {
+            background-color: var(--primary-blue);
+            color: var(--white);
+            padding: 4rem 0;
+            text-align: center;
+            background-image: linear-gradient(rgba(15, 57, 107, 0.8), rgba(15, 57, 107, 0.9)), url('images/HeaderBanner.png');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .page-header h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .doctors-directory {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 3rem;
+        }
+        
+        .doc-profile-card {
+            background-color: var(--white);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--border-color);
+            transition: var(--transition);
+        }
+        
+        .doc-profile-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--primary-blue);
+        }
+        
+        .doc-header {
+            position: relative;
+        }
+        
+        .doc-img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            background-color: var(--accent-blue);
+        }
+        
+        .doc-dept-badge {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            background-color: var(--primary-blue);
+            color: var(--white);
+            padding: 0.5rem 1.5rem;
+            font-size: 0.9rem;
+            font-weight: 600;
+            border-top-right-radius: var(--radius-md);
+        }
+        
+        .doc-body {
+            padding: 2rem;
+        }
+        
+        .doc-body h2 {
+            color: var(--primary-blue);
+            margin-bottom: 0.25rem;
+            font-size: 1.5rem;
+        }
+        
+        .doc-qual {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+        
+        .doc-cert {
+            color: var(--light-green);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            margin-bottom: 1.5rem;
+        }
+        
+        .doc-bio {
+            color: var(--text-dark);
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 2rem;
+            border-top: 1px solid var(--border-color);
+            padding-top: 1.5rem;
+        }
+        
+        .doc-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid var(--border-color);
+            padding-top: 1.5rem;
+        }
+        
+        .doc-timing {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+    </style>
+</head>
+<body class="bg-light">
+
+    <!-- Emergency Bar -->
+    <div class="emergency-bar">
+        <i class="fas fa-ambulance"></i> 24/7 Emergency Care Available | Call Now: 
+        <a href="tel:+919814073215">+91-98140-73215</a>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-heartbeat"></i> Arora Nursing Home
+            </a>
+            <button class="mobile-menu-btn" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="departments.html">Departments</a></li>
+                    <li><a href="doctors.html" class="active">Doctors</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container fade-up">
+            <h1>Our Specialists</h1>
+            <p>Bringing decades of clinical excellence to the Phillaur region</p>
+        </div>
+    </div>
+
+    <!-- Doctors Directory -->
+    <section class="py-section">
+        <div class="container">
+            <div class="doctors-directory">
+                
+                <!-- Dr. Satish Arora -->
+                <div class="doc-profile-card fade-up">
+                    <div class="doc-header">
+                        <img src="images/DrSatishArora.png" alt="Dr. Satish Arora" class="doc-img">
+                        <div class="doc-dept-badge">General Medicine & Surgery</div>
+                    </div>
+                    <div class="doc-body">
+                        <h2>Dr. Satish Arora</h2>
+                        <p class="doc-qual">Senior Consultant & Founder</p>
+                        <div class="doc-cert">
+                            <i class="fas fa-certificate"></i> Verified Specialist
+                        </div>
+                        <p class="doc-bio">
+                            A highly regarded senior clinical practitioner in the region, Dr. Satish Arora leads the medical team. Known for his accurate diagnostics and patient-centric approach, he has built a strong reputation. His treatments cover a wide spectrum of primary and acute care.
+                        </p>
+                        <div class="doc-footer">
+                            <div class="doc-timing">
+                                <i class="fas fa-clock text-primary"></i> <span>Available Mon - Sat</span>
+                            </div>
+                            <a href="contact.html#appointment" class="btn btn-outline btn-sm">Book Visit</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dr. Mohit Sharma -->
+                <div class="doc-profile-card fade-up">
+                    <div class="doc-header">
+                        <img src="images/DrMohitSharma.png" alt="Dr. Mohit Sharma" class="doc-img">
+                        <div class="doc-dept-badge">Orthopaedic Center</div>
+                    </div>
+                    <div class="doc-body">
+                        <h2>Dr. Mohit Sharma</h2>
+                        <p class="doc-qual">Consultant Orthopaedic Surgeon</p>
+                        <div class="doc-cert">
+                            <i class="fas fa-bone"></i> Joint & Trauma Specialist
+                        </div>
+                        <p class="doc-bio">
+                            Specializing in comprehensive musculoskeletal issues, Dr. Mohit Sharma leads the Orthopaedic Center at Arora Nursing Home. His surgical expertise spans from treating bone fractures and joint degenerative issues to implementing advanced trauma recovery protocols.
+                        </p>
+                        <div class="doc-footer">
+                            <div class="doc-timing">
+                                <i class="fas fa-clock text-primary"></i> <span>Morning & Evening OPD</span>
+                            </div>
+                            <a href="contact.html#appointment" class="btn btn-outline btn-sm">Book Visit</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Placeholder Specialist -->
+                <div class="doc-profile-card fade-up">
+                    <div class="doc-header">
+                        <img src="https://placehold.co/500x600/F7FAFC/4A5568?text=Placeholder" alt="Specialist Physician" class="doc-img">
+                        <div class="doc-dept-badge">Gynaecology / Obstetrics</div>
+                    </div>
+                    <div class="doc-body">
+                        <h2>Visiting Consultants</h2>
+                        <p class="doc-qual">Various Specialized Departments</p>
+                        <div class="doc-cert">
+                            <i class="fas fa-user-md"></i> Board Certified
+                        </div>
+                        <p class="doc-bio">
+                            Arora Nursing Home partners with a rotating schedule of highly qualified consulting specialists. They provide expert care in fields such as Gynaecology, ENT, Gastroenterology, and Endocrinology, extending the hospital's multi-specialty capabilities.
+                        </p>
+                        <div class="doc-footer">
+                            <div class="doc-timing">
+                                <i class="fas fa-calendar-alt text-primary"></i> <span>By Appointment Only</span>
+                            </div>
+                            <a href="contact.html#appointment" class="btn btn-primary btn-sm" style="color:white !important;">Inquire Now</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Arora Nursing Home</h3>
+                    <p>Providing exceptional, accessible healthcare to Phillaur, Jalandhar, and surrounding regions.</p>
+                </div>
+                
+                <div class="footer-col" itemscope itemtype="http://schema.org/MedicalClinic">
+                    <h3>Contact Information</h3>
+                    <ul class="contact-list">
+                        <li><i class="fas fa-map-marker-alt"></i> <span itemprop="address">Near Kila Road, Opp. Baba LAL Dyal Mandir, Near Post Office, Phillaur, 144410</span></li>
+                        <li><i class="fas fa-phone-alt"></i> <span itemprop="telephone">0182-622-2025, +91-98140-73215</span></li>
+                        <li><i class="fas fa-clock"></i> 24/7 Emergency Services</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Arora Nursing Home. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

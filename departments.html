@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Departments | Arora Nursing Home | Phillaur</title>
+    <meta name="description" content="Explore the specialized medical departments at Arora Nursing Home, including Gynaecology, Orthopaedics, ENT, Gastroenterology, and Laparoscopic Surgery.">
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .page-header {
+            background-color: var(--primary-blue);
+            color: var(--white);
+            padding: 4rem 0;
+            text-align: center;
+            background-image: linear-gradient(rgba(15, 57, 107, 0.9), rgba(15, 57, 107, 0.9)), url('images/HeaderBanner.png');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .page-header h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .dept-list-container {
+            display: flex;
+            flex-direction: column;
+            gap: 3rem;
+        }
+        
+        .dept-row {
+            display: grid;
+            grid-template-columns: 350px 1fr;
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border-color);
+            transition: var(--transition);
+        }
+        
+        .dept-row:hover {
+            box-shadow: var(--shadow-md);
+            transform: translateY(-3px);
+            border-color: var(--accent-blue);
+        }
+        
+        .dept-image {
+            background-color: var(--bg-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            border-right: 1px solid var(--border-color);
+        }
+        
+        .dept-icon-lg {
+            font-size: 5rem;
+            color: var(--primary-blue);
+            opacity: 0.8;
+            transition: var(--transition);
+        }
+        
+        .dept-row:hover .dept-icon-lg {
+            color: var(--light-green);
+            transform: scale(1.1);
+        }
+        
+        .dept-details {
+            padding: 2.5rem;
+        }
+        
+        .dept-details h2 {
+            color: var(--primary-blue);
+            margin-bottom: 1rem;
+            font-size: 1.8rem;
+        }
+        
+        .dept-details p {
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
+        }
+        
+        .treatment-list {
+            list-style: none;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.75rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .treatment-list li {
+            position: relative;
+            padding-left: 1.5rem;
+            font-size: 0.95rem;
+            color: var(--text-dark);
+        }
+        
+        .treatment-list li::before {
+            content: '\f00c';
+            font-family: 'FontAwesome';
+            position: absolute;
+            left: 0;
+            top: 2px;
+            color: var(--light-green);
+            font-size: 0.8rem;
+        }
+        
+        /* Specialized aesthetic for Wellness */
+        .dept-row.wellness {
+            background-color: #FAFCFE;
+            border-color: #E2E8F0;
+        }
+        
+        @media (max-width: 992px) {
+            .dept-row {
+                grid-template-columns: 1fr;
+            }
+            .dept-image {
+                border-right: none;
+                border-bottom: 1px solid var(--border-color);
+                padding: 3rem;
+            }
+            .treatment-list {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Emergency Bar -->
+    <div class="emergency-bar">
+        <i class="fas fa-ambulance"></i> 24/7 Emergency Care Available | Call Now: 
+        <a href="tel:+919814073215">+91-98140-73215</a>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-heartbeat"></i> Arora Nursing Home
+            </a>
+            <button class="mobile-menu-btn" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="departments.html" class="active">Departments</a></li>
+                    <li><a href="doctors.html">Doctors</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container fade-up">
+            <h1>Clinical Departments</h1>
+            <p>Comprehensive medical expertise tailored to the Phillaur community</p>
+        </div>
+    </div>
+
+    <!-- Departments List -->
+    <section class="py-section bg-light">
+        <div class="container">
+            <div class="dept-list-container">
+                
+                <!-- Gynaecology -->
+                <div class="dept-row fade-up" id="gynaecology">
+                    <div class="dept-image">
+                        <i class="fas fa-baby dept-icon-lg"></i>
+                    </div>
+                    <div class="dept-details">
+                        <h2>Gynaecology & Obstetrics</h2>
+                        <p>Meticulously crafted to address the full spectrum of female reproductive health. We emphasize patient privacy, female-centric compassionate care, and a safe clinical environment.</p>
+                        <ul class="treatment-list">
+                            <li>Comprehensive Maternity Services</li>
+                            <li>Prenatal Care Protocols</li>
+                            <li>Maternal Diagnostics</li>
+                            <li>Routine Gynaecological Screenings</li>
+                        </ul>
+                        <div class="mt-2">
+                            <a href="contact.html#appointment" class="btn btn-outline btn-sm">Book Consultation</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Orthopaedics -->
+                <div class="dept-row fade-up" id="orthopaedics">
+                    <div class="dept-image">
+                        <i class="fas fa-bone dept-icon-lg"></i>
+                    </div>
+                    <div class="dept-details">
+                        <h2>Orthopaedics & Joint Replacement</h2>
+                        <p>Operating as a designated Orthopaedic Center, we treat a wide variety of musculoskeletal issues with high-contrast, accessible care designed specifically for geriatric and trauma patients.</p>
+                        <ul class="treatment-list">
+                            <li>Bone Fractures & Trauma Recovery</li>
+                            <li>Arthritis Management</li>
+                            <li>Joint Degenerative Issues</li>
+                            <li>Led by Dr. Mohit Sharma</li>
+                        </ul>
+                        <div class="mt-2">
+                            <a href="contact.html#appointment" class="btn btn-outline btn-sm">Book Consultation</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- General & Laparoscopic Surgery -->
+                <div class="dept-row fade-up" id="surgery">
+                    <div class="dept-image">
+                        <i class="fas fa-procedures dept-icon-lg"></i>
+                    </div>
+                    <div class="dept-details">
+                        <h2>General & Laparoscopic Surgery</h2>
+                        <p>The core clinical strength of our facility. We offer advanced minimally invasive (laparoscopic) surgical capabilities, ensuring physiological and recovery benefits such as smaller incisions and faster healing times.</p>
+                        <ul class="treatment-list">
+                            <li>Minimally Invasive Surgery</li>
+                            <li>General Surgical Interventions</li>
+                            <li>Abdominal Pathologies</li>
+                            <li>Rapid Recovery Protocols</li>
+                        </ul>
+                        <div class="mt-2">
+                            <a href="contact.html#appointment" class="btn btn-outline btn-sm">Book Consultation</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ENT -->
+                <div class="dept-row fade-up" id="ent">
+                    <div class="dept-image">
+                        <i class="fas fa-head-side-medical dept-icon-lg"></i>
+                    </div>
+                    <div class="dept-details">
+                        <h2>Ear, Nose, and Throat (ENT)</h2>
+                        <p>Specialized audiological diagnostics and treatments for complex head and neck conditions. We also provide dedicated pediatric ENT care to reassure parents searching for reliable local specialists.</p>
+                        <ul class="treatment-list">
+                            <li>Audiological Diagnostics</li>
+                            <li>Chronic Sinus Infections</li>
+                            <li>Throat Pathologies & Tonsillitis</li>
+                            <li>Pediatric ENT Care</li>
+                        </ul>
+                        <div class="mt-2">
+                            <a href="contact.html#appointment" class="btn btn-outline btn-sm">Book Consultation</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gastroenterology -->
+                <div class="dept-row fade-up" id="gastroenterology">
+                    <div class="dept-image">
+                        <i class="fas fa-stomach dept-icon-lg"></i>
+                    </div>
+                    <div class="dept-details">
+                        <h2>Gastroenterology</h2>
+                        <p>Equipped to treat complex digestive system disorders highly prevalent in the region. We offer specialized diagnostics and continuous care for gastrointestinal health.</p>
+                        <ul class="treatment-list">
+                            <li>Endoscopic & Colonoscopic Diagnostics</li>
+                            <li>Liver Health Management</li>
+                            <li>Gastrointestinal Infection Treatments</li>
+                            <li>Dietary Counseling Protocols</li>
+                        </ul>
+                        <div class="mt-2">
+                            <a href="contact.html#appointment" class="btn btn-outline btn-sm">Book Consultation</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Endocrinology -->
+                <div class="dept-row fade-up" id="endocrinology">
+                    <div class="dept-image">
+                        <i class="fas fa-dna dept-icon-lg"></i>
+                    </div>
+                    <div class="dept-details">
+                        <h2>Endocrinology & Internal Medicine</h2>
+                        <p>Catering to complex hormonal and metabolic disorders. We emphasize continuous care, lifestyle management, and daily wellness strategies to navigate chronic conditions.</p>
+                        <ul class="treatment-list">
+                            <li>Diabetes Mellitus Management</li>
+                            <li>Thyroid Dysfunctions (Hypo/Hyper)</li>
+                            <li>Metabolic Syndromes</li>
+                            <li>Seasonal Viral Infections Diagnosis</li>
+                        </ul>
+                        <div class="mt-2">
+                            <a href="contact.html#appointment" class="btn btn-outline btn-sm">Book Consultation</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Dermatology / Wellness -->
+                <div class="dept-row wellness fade-up" id="dermatology">
+                    <div class="dept-image" style="background-color: transparent;">
+                        <i class="fas fa-spa dept-icon-lg" style="color: #F6AD55;"></i>
+                    </div>
+                    <div class="dept-details">
+                        <h2 style="color: #DD6B20;">Wellness, Dermatology & Aesthetics</h2>
+                        <p>A specialized, tranquil sector dedicated to elective medical care, holistic health, and aesthetic vitality. Separate from our acute clinical departments, offering a sanctuary for anti-aging and regenerative protocols.</p>
+                        <ul class="treatment-list">
+                            <li>Dermatological Interventions</li>
+                            <li>Elective Anti-Aging Treatments</li>
+                            <li>Regenerative Therapies</li>
+                            <li>Holistic Skin Protocols</li>
+                        </ul>
+                        <div class="mt-2">
+                            <a href="contact.html#appointment" class="btn btn-outline btn-sm" style="border-color: #DD6B20; color: #DD6B20;">Book Consultation</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Arora Nursing Home</h3>
+                    <p>Providing exceptional, accessible healthcare to Phillaur, Jalandhar, and surrounding regions.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services & Insurance</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Departments</h3>
+                    <ul>
+                        <li><a href="#gynaecology">Gynaecology</a></li>
+                        <li><a href="#orthopaedics">Orthopaedics</a></li>
+                        <li><a href="#surgery">Surgery</a></li>
+                        <li><a href="#ent">ENT</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col" itemscope itemtype="http://schema.org/MedicalClinic">
+                    <h3>Contact Information</h3>
+                    <ul class="contact-list">
+                        <li><i class="fas fa-map-marker-alt"></i> <span itemprop="address">Near Kila Road, Opp. Baba LAL Dyal Mandir, Near Post Office, Phillaur, 144410</span></li>
+                        <li><i class="fas fa-phone-alt"></i> <span itemprop="telephone">0182-622-2025, +91-98140-73215</span></li>
+                        <li><i class="fas fa-envelope"></i> contact@aroranursinghome.com</li>
+                        <li><i class="fas fa-clock"></i> 24/7 Emergency Services</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Arora Nursing Home. All rights reserved. Designed for healthcare excellence.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
